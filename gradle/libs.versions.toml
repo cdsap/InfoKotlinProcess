@@ -20,4 +20,4 @@ json-schema-validator = { module = "com.networknt:json-schema-validator", versio
 
 [plugins]
 pluginPublish = { id = "com.gradle.plugin-publish", version = "2.2.1" }
-ktlint = { id = "org.jlleitschuh.gradle.ktlint", version = "15.0.0" }
+ktlint = { id = "org.jlleitschuh.gradle.ktlint", version = "15.0.1" }
